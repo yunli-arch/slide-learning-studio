@@ -1,0 +1,5 @@
+interface:
+  display_name: "PPT 逐页学习与制作"
+  short_description: "上传参考 PPT，逐页分类入库；和你确认内容、选模板、出图并确认后再做下一页"
+  default_prompt: "使用 $slide-learning-studio。任务：[学习入库／逐页制作]。参考案例：[上传 PPT 或截图]。待制作原稿：[上传文件]。本页素材：[可选上传图片或数据]。"
+
