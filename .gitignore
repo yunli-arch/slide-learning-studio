@@ -1,5 +1,7 @@
 node_modules/
-???/
+/模板库/
 *.pptx
 *.pdf
 *.docx
+!assets/模板库/**/*.pptx
+!assets/模板库/**/*.pdf
